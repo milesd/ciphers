@@ -1,2 +1,5 @@
 #!/bin/sh
 tr abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ nopqrstuvwxyzabcdefghijklmNOPQRSTUVWXYZABCDEFGHIJKLM
+
+# After a couple of decades, I know better
+tr a-zA-Z n-za-mN-ZA-M
